@@ -6,7 +6,7 @@
 
 # Himi
 
-**Developer · UI/UX · Frontend & .NET**
+**Developer · Himi · Frontend & .NET**
 
 [![Website](https://img.shields.io/badge/Website-himi.net.cn-326483?style=flat-square)](https://himi.net.cn/)
 [![GitHub](https://img.shields.io/badge/GitHub-Himi233-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Himi233)
