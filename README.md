@@ -57,26 +57,6 @@
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-326483?style=flat-square&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-326483?style=flat-square&logo=git&logoColor=white)
 
-## GitHub 数据
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg">
-  <img src="./profile/stats.svg" alt="Himi 的 GitHub 公开统计" width="100%">
-</picture>
-
-## 项目
-
-| 项目 | 简介 | 技术 | 链接 |
-| --- | --- | --- | --- |
-| **Himi** | 个人站点 Himi，代码与内容分仓管理 | Astro · Svelte · TypeScript | [himi.net.cn](https://himi.net.cn/) |
-| **HimiAPI** | Himi 的动态数据接口服务 | .NET 10 · SQL Server · Dapper | [项目介绍](https://himi.net.cn/projects/) |
-
-## Now
-
-- 完善 Himi 站点与个人展示内容
-- 继续建设 HimiAPI 与 .NET 工程化实践
-- 学习产品与 UI/UX 方法，把过程沉淀成笔记
-
 ## 联系
 
 - GitHub：[Himi233](https://github.com/Himi233)
