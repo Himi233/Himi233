@@ -23,7 +23,7 @@
 
 ## 技术栈
 
-**前端 · 熟悉**
+**前端**
 
 ![Vite](https://img.shields.io/badge/Vite-326483?style=flat-square&logo=vite&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-326483?style=flat-square&logo=javascript&logoColor=white)
@@ -31,7 +31,7 @@
 ![Vue](https://img.shields.io/badge/Vue-326483?style=flat-square&logo=vuedotjs&logoColor=white)
 ![Svelte](https://img.shields.io/badge/Svelte-326483?style=flat-square&logo=svelte&logoColor=white)
 
-**后端 · 熟悉**
+**后端**
 
 ![.NET](https://img.shields.io/badge/.NET-326483?style=flat-square&logo=dotnet&logoColor=white)
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-326483?style=flat-square)
@@ -46,7 +46,7 @@
 ![Redis](https://img.shields.io/badge/Redis-326483?style=flat-square&logo=redis&logoColor=white)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-326483?style=flat-square&logo=rabbitmq&logoColor=white)
 
-**运维与工程化 · 熟悉**
+**运维与工程化**
 
 ![Linux](https://img.shields.io/badge/Linux-326483?style=flat-square&logo=linux&logoColor=white)
 ![Shell](https://img.shields.io/badge/Shell-326483?style=flat-square&logo=gnubash&logoColor=white)
